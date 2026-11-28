@@ -41,7 +41,10 @@ let isIconOnly = !Astro.slots.has('default') && icon && icon !== null;
     display: inline-flex;
     align-items: center;
     justify-content: start;
-    transition: all var(--transition-fast);
+    transition:
+      background-color var(--transition-fast),
+      border-color var(--transition-fast),
+      color var(--transition-fast);
 
     &.small {
       padding: var(--space-xs);
@@ -123,7 +126,7 @@ let isIconOnly = !Astro.slots.has('default') && icon && icon !== null;
       margin-inline-start: auto;
       aspect-ratio: 1;
       flex-shrink: 0;
-      transition: all var(--transition-fast);
+      transition: transform var(--transition-fast);
     }
   }
 </style>

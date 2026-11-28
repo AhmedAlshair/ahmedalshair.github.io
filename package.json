@@ -13,17 +13,17 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@astrojs/check": "^0.9.9",
-    "@astrojs/sitemap": "^3.7.3",
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/sitemap": "^3.7.6",
     "@astrojs/svelte": "^9.1.6",
-    "astro": "^7.4.12",
-    "svelte": "^5.57.3"
+    "astro": "^7.4.13",
+    "svelte": "^5.59.2"
   },
   "devDependencies": {
-    "@astrojs/compiler-rs": "^0.5.2",
+    "@astrojs/compiler-rs": "^0.5.3",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.1",
-    "oxfmt": "^0.78.0",
+    "lint-staged": "^17.6.2",
+    "oxfmt": "^0.80.0",
     "typescript": "~6.0.0"
   },
   "lint-staged": {
